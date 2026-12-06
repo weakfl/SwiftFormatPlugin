@@ -30,8 +30,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "swiftformat",
-            url: "https://github.com/nicklockwood/SwiftFormat/releases/download/0.64.7/swiftformat.artifactbundle.zip",
-            checksum: "44b9cacf63d3a7d1610ad03b3b0556514df70bdcc6ba24cd9b3abad345c957f1"
+            url: "https://github.com/nicklockwood/SwiftFormat/releases/download/0.64.8/swiftformat.artifactbundle.zip",
+            checksum: "f1facdc9efbeb9cad2af7e91836178ca9854f909e86347385b263cd85ab44c3b"
         )
     ]
 )
